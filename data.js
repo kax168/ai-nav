@@ -49,6 +49,7 @@ const AI_TOOLS = [
   { name: "Beautiful.ai", desc: "AI驱动的演示文稿设计工具", url: "https://www.beautiful.ai", free: false, category: "AI办公", tags: ["PPT", "设计"] },
   { name: "Tome", desc: "AI叙事演示工具，自动生成故事化PPT", url: "https://tome.app", free: false, category: "AI办公", tags: ["PPT", "叙事"] },
   { name: "ChatPDF", desc: "上传PDF文档，AI帮你阅读和总结", url: "https://www.chatpdf.com", free: true, category: "AI办公", tags: ["PDF", "阅读"] },
+  { name: "Remio", desc: "本地优先AI记忆与知识库，索引文件、网页、会议、邮件和笔记，快速找回个人上下文", url: "https://remio.ai", free: false, category: "AI办公", tags: ["知识库", "本地优先", "效率"] },
   { name: "Otter.ai", desc: "AI会议记录工具，实时转录和总结会议内容", url: "https://otter.ai", free: false, category: "AI办公", tags: ["会议", "转录"] },
   { name: "飞书智能伙伴", desc: "飞书内置AI助手，提升团队协作效率", url: "https://www.feishu.cn/product/ai", free: false, category: "AI办公", tags: ["协作", "中文"] },
   { name: "WPS AI", desc: "WPS内置AI助手，智能写作和数据分析", url: "https://ai.wps.cn", free: false, category: "AI办公", tags: ["文档", "中文"] },
